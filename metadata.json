@@ -1,0 +1,6 @@
+{
+  "name": "Infinity AR Refrigeração e Climatização",
+  "description": "Especialistas em ar-condicionado residencial e empresarial, câmaras frias, infraestruturas e geladeiras industriais no Triângulo Mineiro. Orçamentos rápidos e agendamento online.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

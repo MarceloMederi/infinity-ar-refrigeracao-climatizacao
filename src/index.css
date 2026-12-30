@@ -1,0 +1,171 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-brand-navy: #0b3b75;
+  --color-brand-cyan: #0284c7;
+  --color-brand-green: #4c7920;
+  --color-brand-lime: #95c83d;
+  --color-brand-ice: #0ea5e9;
+  --color-brand-steel: #334155;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    min-width: 320px;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Official Google Sign-In Material Button styling per workspace-integration skill */
+.gsi-material-button {
+  -moz-user-select: none;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  -webkit-appearance: none;
+  background-color: #ffffff;
+  background-image: none;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  box-sizing: border-box;
+  color: #0f172a;
+  cursor: pointer;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 500;
+  height: 42px;
+  letter-spacing: 0.1px;
+  outline: none;
+  overflow: hidden;
+  padding: 0 14px;
+  position: relative;
+  text-align: center;
+  transition: background-color 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+  vertical-align: middle;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gsi-material-button:hover:not(:disabled) {
+  background-color: #f8fafc;
+  border-color: #94a3b8;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08);
+}
+
+.gsi-material-button:focus-visible {
+  outline: 2px solid #0284c7;
+  outline-offset: 2px;
+}
+
+.gsi-material-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.gsi-material-button-content-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.gsi-material-button-icon {
+  height: 18px;
+  width: 18px;
+  flex-shrink: 0;
+}
+
+/* Dark theme is scoped to the admin root; the public website remains unchanged. */
+[data-admin-theme="dark"] {
+  color-scheme: dark;
+  background-color: #0f172a;
+  color: #e2e8f0;
+}
+
+[data-admin-theme="dark"] .bg-white { background-color: #1e293b; }
+[data-admin-theme="dark"] .bg-slate-50 { background-color: #0f172a; }
+[data-admin-theme="dark"] .bg-slate-100 { background-color: #273449; }
+[data-admin-theme="dark"] .bg-slate-200 { background-color: #334155; }
+[data-admin-theme="dark"] .bg-white\/95 { background-color: rgb(30 41 59 / 95%); }
+[data-admin-theme="dark"] .bg-white\/90,
+[data-admin-theme="dark"] .bg-white\/80 { background-color: #273449; }
+[data-admin-theme="dark"] .bg-slate-50\/70,
+[data-admin-theme="dark"] .bg-slate-100\/80 { background-color: #273449; }
+[data-admin-theme="dark"] .bg-amber-50\/70 { background-color: #33260f; }
+[data-admin-theme="dark"] .bg-sky-50 { background-color: #102b40; }
+[data-admin-theme="dark"] .bg-amber-50 { background-color: #33260f; }
+[data-admin-theme="dark"] .bg-amber-100,
+[data-admin-theme="dark"] .bg-amber-200 { background-color: #49330e; }
+[data-admin-theme="dark"] .bg-sky-100 { background-color: #123a53; }
+[data-admin-theme="dark"] .bg-emerald-100 { background-color: #0b3a36; }
+[data-admin-theme="dark"] .bg-orange-100 { background-color: #42240d; }
+[data-admin-theme="dark"] .bg-indigo-100 { background-color: #252653; }
+[data-admin-theme="dark"] .bg-red-100 { background-color: #431b22; }
+[data-admin-theme="dark"] .bg-gradient-to-r { background-image: none; background-color: #1e293b; }
+
+[data-admin-theme="dark"] .text-slate-900,
+[data-admin-theme="dark"] .text-slate-800 { color: #f1f5f9; }
+[data-admin-theme="dark"] .text-slate-700,
+[data-admin-theme="dark"] .text-slate-600 { color: #cbd5e1; }
+[data-admin-theme="dark"] .text-slate-500,
+[data-admin-theme="dark"] .text-slate-400 { color: #94a3b8; }
+[data-admin-theme="dark"] .text-\[\#0B172A\] { color: #f1f5f9; }
+[data-admin-theme="dark"] [class~="text-[#0B3B75]"] { color: #7dd3fc; }
+[data-admin-theme="dark"] .text-sky-950,
+[data-admin-theme="dark"] .text-sky-900,
+[data-admin-theme="dark"] .text-amber-950,
+[data-admin-theme="dark"] .text-amber-900,
+[data-admin-theme="dark"] .text-emerald-950,
+[data-admin-theme="dark"] .text-orange-900,
+[data-admin-theme="dark"] .text-indigo-900,
+[data-admin-theme="dark"] .text-red-900 { color: #e2e8f0; }
+[data-admin-theme="dark"] .text-sky-700 { color: #7dd3fc; }
+[data-admin-theme="dark"] .text-amber-700 { color: #fcd34d; }
+[data-admin-theme="dark"] .text-orange-700 { color: #fdba74; }
+[data-admin-theme="dark"] .text-emerald-700 { color: #6ee7b7; }
+[data-admin-theme="dark"] .text-indigo-700 { color: #a5b4fc; }
+[data-admin-theme="dark"] .text-red-700 { color: #fca5a5; }
+
+[data-admin-theme="dark"] .border-slate-100,
+[data-admin-theme="dark"] .border-slate-200,
+[data-admin-theme="dark"] .border-slate-300 { border-color: #475569; }
+[data-admin-theme="dark"] .border-white { border-color: #334155; }
+
+[data-admin-theme="dark"] .hover\:bg-slate-100:hover,
+[data-admin-theme="dark"] .hover\:bg-slate-50:hover,
+[data-admin-theme="dark"] .hover\:bg-white:hover { background-color: #334155; }
+[data-admin-theme="dark"] .hover\:text-slate-900:hover { color: #f8fafc; }
+[data-admin-theme="dark"] .hover\:text-\[\#0B3B75\]:hover { color: #bae6fd; }
+
+[data-admin-theme="dark"] .bg-emerald-50 { background-color: #052e2b; }
+[data-admin-theme="dark"] .border-emerald-200 { border-color: #115e59; }
+[data-admin-theme="dark"] .text-emerald-900 { color: #a7f3d0; }
+[data-admin-theme="dark"] .bg-red-50 { background-color: #3b1218; }
+[data-admin-theme="dark"] .border-red-200 { border-color: #7f1d1d; }
+[data-admin-theme="dark"] .text-red-800 { color: #fecaca; }
+[data-admin-theme="dark"] .bg-amber-50 { background-color: #3b2508; }
+[data-admin-theme="dark"] .border-amber-200 { border-color: #854d0e; }
+[data-admin-theme="dark"] .text-amber-900 { color: #fde68a; }
+[data-admin-theme="dark"] .bg-sky-50 { background-color: #082f49; }
+[data-admin-theme="dark"] .border-sky-200 { border-color: #075985; }
+[data-admin-theme="dark"] .text-sky-700 { color: #7dd3fc; }
+
+[data-admin-theme="dark"] input,
+[data-admin-theme="dark"] select,
+[data-admin-theme="dark"] textarea {
+  color-scheme: dark;
+}
